@@ -3,7 +3,12 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-CSV_PATH = Path("results\\runs_summary.csv")
+CSV_PATH = (
+    Path(__file__).resolve().parent.parent
+    / "data"
+    / "results"
+    / "runs_summary.csv"
+)
 
 
 def main() -> None:
