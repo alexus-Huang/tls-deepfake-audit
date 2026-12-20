@@ -131,8 +131,6 @@ Save the file in `data\raw\`. `load_domains` accepts .txt or .csv with any colum
 python -c "from tlsaudit.dataset import load_domains; d,r=load_domains(r'data/raw/FILE.csv'); print(len(d), 'valid,', r, 'rejected'); print(d[:5])"
 ```
 
-Confirm the sample looks right and get approval before scanning, then start with `--limit 10`. Use `--skip` and `--limit` to scan large files in chunks. Exclusions are applied before chunking, so don't change `exclude.txt` between chunks.
-
 ## Library comparison (summary)
 
 | Library | Lists all accepted ciphers | What it adds |
