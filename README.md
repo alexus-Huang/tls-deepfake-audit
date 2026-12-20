@@ -7,7 +7,6 @@ CMPM118 project: a safety-limited, active TLS probing tool built to answer one r
 - **Working:** dataset loader with an exclusion list, safety-limited SSLyze scanner (certificate, TLS 1.3 and TLS 1.2 cipher suites), run recorder, analysis scripts, and a four-library comparison harness.
 - **Measured:** 300 names from the Tranco top list (2026-11-08) and a 10-domain four-library comparison (2026-11-02), all from campus ResWiFi.
 - **Tests:** 80 unit tests, none of which touch the network.
-- **Not done:** larger datasets (the instructor will provide them), parallel DNS lookups, resume support.
 
 ## Results at a glance (300 names scanned)
 
